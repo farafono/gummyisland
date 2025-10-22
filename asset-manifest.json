@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/gummyisland/static/css/main.722485a4.css",
+    "main.js": "/gummyisland/static/js/main.0b52bff9.js",
+    "static/media/meal.mp4": "/gummyisland/static/media/meal.dafd685a4332006d619a.mp4",
+    "static/media/welcome.png": "/gummyisland/static/media/welcome.5c282385e3f79bc16b79.png",
+    "static/media/findus.png": "/gummyisland/static/media/findus.604ff38e31054fed63ec.png",
+    "static/media/bg.png": "/gummyisland/static/media/bg.3d421b1b5682e1b67deb.png",
+    "static/media/founder.png": "/gummyisland/static/media/founder.c9de044c310dcc82e5c3.png",
+    "static/media/gallery01.png": "/gummyisland/static/media/gallery01.d4530c3efdce541b19be.png",
+    "static/media/gallery02.png": "/gummyisland/static/media/gallery02.8cc4f1da5f65b39d834d.png",
+    "static/media/gallery04.png": "/gummyisland/static/media/gallery04.ca8e02ff13524ac4e991.png",
+    "static/media/gallery03.png": "/gummyisland/static/media/gallery03.57b9e19401c89956a77a.png",
+    "static/media/laurels.png": "/gummyisland/static/media/laurels.7047f88bf49535f723e0.png",
+    "static/media/overlaybg.png": "/gummyisland/static/media/overlaybg.165362eea72d1614ae28.png",
+    "static/media/path.png": "/gummyisland/static/media/path.bfc977816eae05b5156a.png",
+    "static/media/G.png": "/gummyisland/static/media/G.c86083221b22b26a1b48.png",
+    "static/media/logo.png": "/gummyisland/static/media/logo.13bae499b5d50e598426.png",
+    "static/media/award02.png": "/gummyisland/static/media/award02.8bbdd51499739653b003.png",
+    "static/media/award05.png": "/gummyisland/static/media/award05.48a7f5206184009dcb29.png",
+    "static/media/award01.png": "/gummyisland/static/media/award01.361a4bc44b59b55abeda.png",
+    "static/media/award03.png": "/gummyisland/static/media/award03.3f7ee934c17dccbd5fc6.png",
+    "static/media/spoon.svg": "/gummyisland/static/media/spoon.d079f43fbcf509908d3865293080795a.svg",
+    "index.html": "/gummyisland/index.html",
+    "main.722485a4.css.map": "/gummyisland/static/css/main.722485a4.css.map",
+    "main.0b52bff9.js.map": "/gummyisland/static/js/main.0b52bff9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.722485a4.css",
+    "static/js/main.0b52bff9.js"
+  ]
+}
